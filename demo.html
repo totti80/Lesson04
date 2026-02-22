@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DEMO</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="font-['georgia']">
+        <header class="flex justify-center items-center h-40 bg-no-repeat bg-cover bg-center bg-[url('imgs/yama.jpeg')]">
+            <h1 class="text-3xl font-bold drop-shadow-md text-white">ヘッダー</h1>
+        </header>
+
+        <main>
+            <h1 class="flex justify-center items-center h-12 bg-blue-100">メインコンテンツ</h1>
+            <section class="sm:flex">
+                <section id="left" class="w-1/4 p-2">
+                    <nav>
+                        <h2>メニュー</h2>
+                        <ul>
+                            <li><a href="" class="hover:bg-blue-500 hover:text-white">HOME</a></li>
+                            <li><a href="" class="hover:bg-blue-500 hover:text-white">ACCESS</a></li>
+                            <li><a href="" class="hover:bg-blue-500 hover:text-white">CONTACT</a></li>
+                        </ul>
+                    </nav>
+                </section>
+                <section id="right" class="w-full p-2 sm:border-t-0 border-t-4 border-l-4 border-slate-100">
+                    <section class="p-6">
+                        <h2>コンテンツ1</h2>
+                        <p>今日の北海道</p>
+                        <img src="imgs/hokkaido.jpeg" alt="">
+                    </section>
+                    <section class="p-6">
+                        <h2>コンテンツ2</h2>
+                        <p>今日の青森</p>
+                        <img src="imgs/aomori.jpg" alt="">
+                    </section>
+                    <section class="p-6">
+                        <h2>コンテンツ3</h2>
+                        <p>今日の宮崎</p>
+                        <img src="imgs/miyazaki.jpeg" alt="">
+                    </section>
+                    <section class="p-6">
+                        <h2>コンテンツ4</h2>
+                        <p>今日の東京</p>
+                        <img src="imgs/tokyo.jpeg" alt="">
+                    </section>
+                </section>
+            </section>
+        </main>
+
+        <footer class="flex justify-center bg-green-300 py-8">
+            フッター
+        </footer>
+    </body>
+
+</html>
